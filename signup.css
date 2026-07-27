@@ -1,0 +1,441 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#8fb2ff,#5c8df6);
+    overflow:hidden;
+    padding:15px;
+}
+
+/* Form Card */
+
+.form{
+    width:100%;
+    max-width:390px;
+    background:#fff;
+    border-radius:18px;
+    padding:18px;
+    box-shadow:0 12px 30px rgba(0,0,0,.15);
+}
+
+/* Header */
+
+.top-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:18px;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    text-decoration:none;
+}
+
+.logo img{
+    width:70px;
+    height:70px;
+    object-fit:contain;
+}
+
+.logo h2{
+    font-size:22px;
+    color:#2962ff;
+    font-weight:700;
+}
+
+.header-icons{
+    display:flex;
+    align-items:center;
+    gap:8px;
+}
+
+.rtl-btn{
+    width:55px;
+    height:36px;
+    border:none;
+    border-radius:18px;
+    background:#2962ff;
+    color:#fff;
+    font-size:12px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.rtl-btn:hover{
+    background:#1f4fd8;
+}
+
+.mode-btn{
+    width:36px;
+    height:36px;
+    border:none;
+    border-radius:50%;
+    background:#f3f4f6;
+    color:#444;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.mode-btn i{
+    font-size:15px;
+}
+
+.mode-btn:hover{
+    background:#2962ff;
+    color:#fff;
+}
+
+/* Inputs */
+
+.input-box{
+    display:flex;
+    align-items:center;
+    height:42px;
+    border:1px solid #ddd;
+    border-radius:10px;
+    padding:0 12px;
+    margin-bottom:10px;
+    transition:.3s;
+}
+
+.input-box:focus-within{
+    border-color:#2962ff;
+    box-shadow:0 0 6px rgba(41,98,255,.2);
+}
+
+.input-box i{
+    color:#777;
+    font-size:14px;
+}
+
+.input-box input{
+    flex:1;
+    border:none;
+    outline:none;
+    padding:0 10px;
+    font-size:13px;
+}
+
+.fa-eye{
+    cursor:pointer;
+}
+
+/* Checkbox */
+
+.remember{
+    display:flex;
+    align-items:center;
+    gap:6px;
+    font-size:12px;
+    color:#666;
+    margin:8px 0 15px;
+}
+
+.remember input{
+    width:14px;
+    height:14px;
+}
+
+/* Signup */
+
+.signup-btn{
+    width:100%;
+    height:42px;
+    border:none;
+    border-radius:10px;
+    background:linear-gradient(90deg,#2962ff,#ff9800);
+    color:#fff;
+    font-size:14px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.signup-btn:hover{
+    transform:translateY(-2px);
+}
+
+/* Divider */
+
+.divider{
+    display:flex;
+    align-items:center;
+    margin:15px 0;
+}
+
+.divider::before,
+.divider::after{
+    content:"";
+    flex:1;
+    height:1px;
+    background:#ddd;
+}
+
+.divider span{
+    padding:0 10px;
+    font-size:11px;
+    color:#888;
+}
+
+/* Social */
+
+.google,
+.apple{
+    width:100%;
+    height:40px;
+    border:1px solid #ddd;
+    border-radius:10px;
+    background:#fff;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:8px;
+    margin-bottom:8px;
+    font-size:13px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.google:hover,
+.apple:hover{
+    background:#f7f7f7;
+}
+
+.google i{
+    color:#000;
+}
+
+.apple i{
+    color:#000;
+}
+
+.login{
+    text-align:center;
+    margin-top:10px;
+    font-size:13px;
+    color:#666;
+}
+
+.login a{
+    text-decoration:none;
+    color:#2962ff;
+    font-weight:600;
+}
+
+.login a:hover{
+    text-decoration:underline;
+}
+/* =========================
+   DARK MODE
+========================= */
+
+body.dark-mode{
+    background:linear-gradient(135deg,#111827,#1f2937);
+}
+
+body.dark-mode .form{
+    background:#1f2937;
+    color:#fff;
+}
+
+body.dark-mode .logo h2{
+    color:#60a5fa;
+}
+
+body.dark-mode .input-box{
+    background:#374151;
+    border-color:#4b5563;
+}
+
+body.dark-mode .input-box input{
+    background:transparent;
+    color:#fff;
+}
+
+body.dark-mode .input-box input::placeholder{
+    color:#cbd5e1;
+}
+
+body.dark-mode .input-box i{
+    color:#cbd5e1;
+}
+
+body.dark-mode .remember,
+body.dark-mode .login{
+    color:#e5e7eb;
+}
+
+body.dark-mode .login a{
+    color:#60a5fa;
+}
+
+body.dark-mode .google,
+body.dark-mode .apple{
+    background:#374151;
+    color:#fff;
+    border-color:#4b5563;
+}
+
+body.dark-mode .apple i{
+    color:#fff;
+}
+
+body.dark-mode .divider::before,
+body.dark-mode .divider::after{
+    background:#4b5563;
+}
+
+body.dark-mode .divider span{
+    color:#cbd5e1;
+}
+
+body.dark-mode .mode-btn{
+    background:#2962ff;
+    color:#fff;
+}
+/* ==========================
+   1024px (Small Laptop)
+========================== */
+@media (max-width:1024px){
+
+    .form{
+        max-width:420px;
+        padding:20px;
+    }
+
+    .logo img{
+        width:60px;
+        height:60px;
+    }
+
+    .logo h2{
+        font-size:24px;
+    }
+
+    .rtl-btn{
+        width:60px;
+        height:38px;
+        font-size:13px;
+    }
+
+    .mode-btn{
+        width:38px;
+        height:38px;
+    }
+
+    .input-box{
+        height:44px;
+    }
+
+    .signup-btn{
+        height:44px;
+    }
+
+    .google,
+    .apple{
+        height:42px;
+    }
+}
+
+
+/* ==========================
+   768px (Tablet)
+========================== */
+@media (max-width:768px){
+
+    body{
+        padding:20px;
+        overflow:auto;
+    }
+
+    .form{
+        width:100%;
+        max-width:400px;
+        padding:18px;
+    }
+
+    .top-header{
+        margin-bottom:16px;
+    }
+
+    .logo img{
+        width:50px;
+        height:50px;
+    }
+
+    .logo h2{
+        font-size:22px;
+    }
+
+    .header-icons{
+        gap:8px;
+    }
+
+    .rtl-btn{
+        width:55px;
+        height:36px;
+        font-size:12px;
+    }
+
+    .mode-btn{
+        width:36px;
+        height:36px;
+    }
+
+    .input-box{
+        height:42px;
+        margin-bottom:10px;
+    }
+
+    .signup-btn{
+        height:42px;
+        font-size:14px;
+    }
+
+    .google,
+    .apple{
+        height:40px;
+        font-size:13px;
+    }
+
+    .login{
+        font-size:13px;
+    }
+}
+body.dark-mode{
+    background:linear-gradient(135deg,#111827,#1f2937);
+}
+
+body.dark-mode .form{
+    background:#1f2937;
+    color:#fff;
+}
+
+body.dark-mode .input-box{
+    background:#374151;
+    border-color:#4b5563;
+}
+
+body.dark-mode .input-box input{
+    color:#fff;
+    background:transparent;
+}
+
+body.dark-mode .input-box input::placeholder{
+    color:#cbd5e1;
+}
