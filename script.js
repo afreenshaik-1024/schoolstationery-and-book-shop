@@ -309,3 +309,41 @@ if (hero) {
     });
 
 }
+// =========================
+// Book FAQ
+// =========================
+
+const bookFaqItems = document.querySelectorAll(".book-faq-item");
+
+if (bookFaqItems.length > 0) {
+
+    bookFaqItems.forEach(item => {
+
+        const question = item.querySelector(".book-faq-question");
+
+        question.addEventListener("click", () => {
+
+            bookFaqItems.forEach(faq => {
+
+                if (faq !== item) {
+                    faq.classList.remove("active");
+                    faq.querySelector(".book-faq-question span").textContent = "+";
+                }
+
+            });
+
+            item.classList.toggle("active");
+
+            const icon = item.querySelector(".book-faq-question span");
+
+            if (item.classList.contains("active")) {
+                icon.textContent = "−";
+            } else {
+                icon.textContent = "+";
+            }
+
+        });
+
+    });
+
+}

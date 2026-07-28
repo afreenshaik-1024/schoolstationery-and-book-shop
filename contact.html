@@ -11,18 +11,23 @@
     <link href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css" rel="stylesheet">
 </head>
 <body>
-    <nav class="navbar">
+<nav class="navbar">
     <div class="nav-container">
 
+        <!-- Logo -->
         <div class="logo">
-            <img src="images/imagelogo.png" alt="EduBooks Logo">
-            <span>EduBooks</span>
+            <a href="/">
+                <img src="images/imagelogo.png" alt="EduBooks Logo">
+                <span>EduBooks</span>
+            </a>
         </div>
 
+        <!-- Mobile Menu Button -->
         <div class="menu-btn" id="menuBtn">
             ☰
         </div>
 
+        <!-- Navigation -->
         <div class="nav-menu" id="navMenu">
 
             <div class="dropdown">
@@ -39,16 +44,19 @@
             <a href="blog.html">Blog</a>
             <a href="contact.html">Contact</a>
 
+            <!-- Right Buttons -->
             <div class="actions">
                 <button class="btn toggle-btn" id="themeBtn">
                     <i class="bi bi-moon-fill" id="themeIcon"></i>
                 </button>
 
-                <button class="btn toggle-btn" id="rtlBtn">RTL</button>
+                <button class="btn toggle-btn" id="rtlBtn">
+                    RTL
+                </button>
 
-             <a href="login.html" class="btn login-btn">
-    Login
-</a>
+                <a href="login.html" class="btn login-btn">
+                    Login
+                </a>
             </div>
 
         </div>
@@ -89,7 +97,10 @@
 
     <div class="section-title">
         <span>Contact Information</span>
-        <h2>Let's Start a Conversation</h2>
+       <h2>
+    Let's Start a 
+    <span>Conversation</span>
+</h2>
         <p>
             Choose the most convenient way to connect with us.
             We're always happy to assist you.
@@ -170,11 +181,16 @@
 <section class="contact-form-section" id="contact-form">
 
     <div class="contact-container">
+
+
         <div class="contact-left">
 
             <span>Send Message</span>
 
-            <h2>Let's Discuss Your Project</h2>
+            <h2>
+                Let's Discuss Your 
+                <span>Project</span>
+            </h2>
 
             <p>
                 Have a question, suggestion, or need support? Fill out the form
@@ -185,11 +201,12 @@
 
         </div>
 
-        <!-- Right Side -->
+
 
         <div class="contact-right">
 
             <form>
+
 
                 <div class="input-group">
 
@@ -199,24 +216,68 @@
 
                 </div>
 
+
+
                 <div class="input-group">
 
                     <input type="tel" placeholder="Phone Number">
+
+                    <input type="text" placeholder="Company Name">
+
+                </div>
+
+
+
+                <div class="input-group">
+
+                    <select>
+                        <option value="">Select Service</option>
+                        <option>Website Development</option>
+                        <option>UI/UX Design</option>
+                        <option>Digital Marketing</option>
+                        <option>Career Guidance</option>
+                    </select>
+
+
+                    <select>
+                        <option value="">Project Budget</option>
+                        <option>Below $500</option>
+                        <option>$500 - $1000</option>
+                        <option>$1000 - $5000</option>
+                        <option>Above $5000</option>
+                    </select>
+
+                </div>
+
+
+
+                <div class="input-group">
+
+                    <input type="text" placeholder="Preferred Contact Time">
 
                     <input type="text" placeholder="Subject">
 
                 </div>
 
+
+
                 <textarea rows="7" placeholder="Write your message..." required></textarea>
 
+
+
                 <button type="submit">
+
                     <i class="fa-solid fa-paper-plane"></i>
+
                     Send Message
+
                 </button>
+
 
             </form>
 
         </div>
+
 
     </div>
 
@@ -243,105 +304,7 @@
     </div>
 
 </section>
-<section class="contact-faq">
 
-    <div class="section-title">
-        <span>FAQ</span>
-        <h2>Frequently Asked Questions</h2>
-        <p>
-            Find quick answers to the questions we receive most often.
-        </p>
-    </div>
-
-    <div class="faq-container">
-
-        <div class="faq-item active">
-
-            <button class="faq-question">
-
-                <span>How can I contact your support team?</span>
-
-                <i class="fa-solid fa-plus"></i>
-
-            </button>
-
-            <div class="faq-answer">
-
-                <p>
-                    You can contact us through the contact form, email, or phone.
-                    Our support team typically responds within 24 hours.
-                </p>
-
-            </div>
-
-        </div>
-
-        <div class="faq-item">
-
-            <button class="faq-question">
-
-                <span>What are your working hours?</span>
-
-                <i class="fa-solid fa-plus"></i>
-
-            </button>
-
-            <div class="faq-answer">
-
-                <p>
-                    Our office is open Monday to Saturday from
-                    9:00 AM to 7:00 PM.
-                </p>
-
-            </div>
-
-        </div>
-
-        <div class="faq-item">
-
-            <button class="faq-question">
-
-                <span>Can I visit your office directly?</span>
-
-                <i class="fa-solid fa-plus"></i>
-
-            </button>
-
-            <div class="faq-answer">
-
-                <p>
-                    Yes, you are welcome to visit during business hours.
-                    We recommend scheduling an appointment in advance.
-                </p>
-
-            </div>
-
-        </div>
-
-        <div class="faq-item">
-
-            <button class="faq-question">
-
-                <span>How long does it take to receive a reply?</span>
-
-                <i class="fa-solid fa-plus"></i>
-
-            </button>
-
-            <div class="faq-answer">
-
-                <p>
-                    Most inquiries receive a response within 24 hours on
-                    business days.
-                </p>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
 <section class="contact-social">
 
     <div class="section-title">

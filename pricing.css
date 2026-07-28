@@ -30,7 +30,7 @@
 .subtitle{
     display:inline-block;
     padding:10px 22px;
-    background:rgba(255,255,255,.18);
+    background:var(--primary);
     border:1px solid rgba(255,255,255,.25);
     border-radius:40px;
     color:#fff;
@@ -39,7 +39,9 @@
     margin-bottom:25px;
     backdrop-filter:blur(12px);
 }
-
+.subtitle:hover{
+    background: var(--secondary);
+}
 .pricing-hero h1{
     font-size:58px;
     font-weight:800;
@@ -49,7 +51,7 @@
 }
 
 .pricing-hero h1 span{
-    color:#FF8C42;
+    color:var(--secondary);
 }
 
 .pricing-hero p{
@@ -78,14 +80,14 @@
 }
 
 .btn-primary{
-    background:#FF8C42;
+    background:var(--primary);
     color:#fff;
     box-shadow:0 15px 35px rgba(255,140,66,.35);
 }
 
 .btn-primary:hover{
     transform:translateY(-6px);
-    background:#ff7b1a;
+    background:var(--secondary);
 }
 
 .btn-outline{
@@ -189,7 +191,7 @@ body.dark .btn-outline:hover{
 .pricing-plans .section-title span{
     display:inline-block;
     color:var(--secondary);
-    font-size:15px;
+    font-size:35px;
     font-weight:600;
     margin-bottom:12px;
 }
@@ -206,7 +208,7 @@ body.dark .btn-outline:hover{
 
 .pricing-plans .section-title p{
     color:var(--text-light);
-    font-size:16px;
+    font-size:26px;
     line-height:1.8;
 }
 
@@ -432,7 +434,7 @@ body.dark .pricing-plans .section-title h2{
 
 .why-plans .section-title span{
     color:var(--secondary);
-    font-size:15px;
+    font-size:25px;
     font-weight:600;
 }
 
@@ -987,7 +989,7 @@ body.dark .faq-answer p{
 
 
 .pricing-cta{
-    padding:100px 8%;
+    padding:30px 8%;
     background:var(--bg-color);
 }
 
@@ -1034,14 +1036,16 @@ body.dark .faq-answer p{
     display:inline-block;
     font-size:15px;
     font-weight:600;
-    background:rgba(255,255,255,.15);
+    background:var(--primary);
     padding:10px 22px;
     border-radius:40px;
     margin-bottom:22px;
 }
-
+.cta-box span:hover{
+    background: var(--secondary);
+}
 .cta-box h2{
-    font-size:48px;
+    font-size:38px;
     margin-bottom:20px;
     font-weight:700;
 }
@@ -1064,8 +1068,8 @@ body.dark .faq-answer p{
     gap:10px;
     margin-top:40px;
     padding:16px 38px;
-    background:#fff;
-    color:var(--primary);
+    background:var(--primary);
+    color:var(--white);
     text-decoration:none;
     border-radius:50px;
     font-size:17px;

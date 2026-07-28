@@ -10,18 +10,23 @@
     <link rel="stylesheet"href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 </head>
 <body>
-    <nav class="navbar">
+ <nav class="navbar">
     <div class="nav-container">
 
+        <!-- Logo -->
         <div class="logo">
-            <img src="images/imagelogo.png" alt="EduBooks Logo">
-            <span>EduBooks</span>
+            <a href="/">
+                <img src="images/imagelogo.png" alt="EduBooks Logo">
+                <span>EduBooks</span>
+            </a>
         </div>
 
+        <!-- Mobile Menu Button -->
         <div class="menu-btn" id="menuBtn">
             ☰
         </div>
 
+        <!-- Navigation -->
         <div class="nav-menu" id="navMenu">
 
             <div class="dropdown">
@@ -38,78 +43,63 @@
             <a href="blog.html">Blog</a>
             <a href="contact.html">Contact</a>
 
+            <!-- Right Buttons -->
             <div class="actions">
                 <button class="btn toggle-btn" id="themeBtn">
                     <i class="bi bi-moon-fill" id="themeIcon"></i>
                 </button>
 
-                <button class="btn toggle-btn" id="rtlBtn">RTL</button>
+                <button class="btn toggle-btn" id="rtlBtn">
+                    RTL
+                </button>
 
-             <a href="login.html" class="btn login-btn">
-    Login
-</a>
+                <a href="login.html" class="btn login-btn">
+                    Login
+                </a>
             </div>
 
         </div>
 
     </div>
 </nav>
-<section class="service-hero">
+<section class="service-hero-section">
 
-    <div class="hero-overlay"></div>
+    <div class="service-hero-overlay"></div>
 
-    <div class="hero-container">
+    <div class="service-hero-container">
 
-        <div class="hero-content">
+        <div class="service-hero-content">
 
-            <span>OUR SERVICES</span>
+            <span class="service-hero-subtitle">
+                OUR SERVICES
+            </span>
 
-            <h1>
+            <h1 class="service-hero-title">
                 Everything You Need
                 <br>
                 <span>For Better Learning</span>
             </h1>
 
-            <p>
+            <p class="service-hero-text">
                 We provide premium quality books, stationery,
                 study materials and fast delivery services
                 to support every learner.
             </p>
 
-            <a href="servicedetails.html" class="hero-btn">
+            <a href="servicedetails.html" class="service-hero-btn">
                 Explore Services →
             </a>
 
-            <div class="hero-features">
-
-                <div class="feature">
-                    <i class="fa-solid fa-book"></i>
-                    <div>
-                        <h4>Wide Range</h4>
-                        <p>Top Quality Books</p>
-                    </div>
-                </div>
-
-                <div class="feature">
-                    <i class="fa-solid fa-truck"></i>
-                    <div>
-                        <h4>Fast Delivery</h4>
-                        <p>Across India</p>
-                    </div>
-                </div>
-
-               
-
-            </div>
+         
 
         </div>
 
     </div>
 
 </section>
-<section class="services">
+<section class="edu-services-section">
 
-    <div class="section-title">
+    <div class="edu-services-heading">
         <span>What We Offer</span>
         <h2>Our Services</h2>
         <p>
@@ -118,10 +108,10 @@
         </p>
     </div>
 
-    <div class="services-container">
+    <div class="edu-services-grid">
 
-        <div class="service-card">
-            <div class="service-icon">
+        <div class="edu-service-box">
+            <div class="edu-service-icon">
                 <i class="fa-solid fa-book-open"></i>
             </div>
             <h3>Academic Books</h3>
@@ -131,8 +121,8 @@
             </p>
         </div>
 
-        <div class="service-card">
-            <div class="service-icon">
+        <div class="edu-service-box">
+            <div class="edu-service-icon">
                 <i class="fa-solid fa-pencil"></i>
             </div>
             <h3>Premium Stationery</h3>
@@ -141,8 +131,8 @@
             </p>
         </div>
 
-        <div class="service-card">
-            <div class="service-icon">
+        <div class="edu-service-box">
+            <div class="edu-service-icon">
                 <i class="fa-solid fa-truck-fast"></i>
             </div>
             <h3>Fast Delivery</h3>
@@ -151,8 +141,8 @@
             </p>
         </div>
 
-        <div class="service-card">
-            <div class="service-icon">
+        <div class="edu-service-box">
+            <div class="edu-service-icon">
                 <i class="fa-solid fa-credit-card"></i>
             </div>
             <h3>Secure Payment</h3>
@@ -161,8 +151,8 @@
             </p>
         </div>
 
-        <div class="service-card">
-            <div class="service-icon">
+        <div class="edu-service-box">
+            <div class="edu-service-icon">
                 <i class="fa-solid fa-graduation-cap"></i>
             </div>
             <h3>Learning Resources</h3>
@@ -171,8 +161,8 @@
             </p>
         </div>
 
-        <div class="service-card">
-            <div class="service-icon">
+        <div class="edu-service-box">
+            <div class="edu-service-icon">
                 <i class="fa-solid fa-headset"></i>
             </div>
             <h3>24/7 Support</h3>
@@ -186,16 +176,15 @@
 </section>
 <section class="how-it-works">
 
-    <div class="container">
-
-        <div class="section-title">
-            <span>How It Works</span>
-            <h2>Simple Process, Better Experience</h2>
-            <p>
-                We make it easy for you to discover, order, and receive
-                quality books and educational products.
-            </p>
-        </div>
+    <div class="edu-process-container">
+<div class="edu-process-heading">
+    <span>How It Works</span>
+    <h2>Simple Process, <span>Better Experience</span></h2>
+    <p>
+        We make it easy for you to discover, order, and receive
+        quality books and educational products.
+    </p>
+</div>
 
         <div class="timeline">
 
@@ -345,92 +334,7 @@
     </div>
 
 </section>
-<section class="faq">
 
-    <div class="faq-container">
-
-        <div class="section-title">
-            <span>Frequently Asked Questions</span>
-            <h2>Got Questions? <span>We've Answers</span></h2>
-        </div>
-
-        <div class="faq-wrapper">
-
-            <div class="faq-item active">
-                <button class="faq-question">
-                    What products do you provide?
-                    <i class="bi bi-plus-lg"></i>
-                </button>
-
-                <div class="faq-answer">
-                    <p>
-                        We offer educational books, study notes, stationery,
-                        premium student packages, and learning essentials.
-                    </p>
-                </div>
-            </div>
-
-            <div class="faq-item">
-                <button class="faq-question">
-                    How long does delivery take?
-                    <i class="bi bi-plus-lg"></i>
-                </button>
-
-                <div class="faq-answer">
-                    <p>
-                        Orders are usually delivered within 2–5 business days,
-                        depending on your location.
-                    </p>
-                </div>
-            </div>
-
-            <div class="faq-item">
-                <button class="faq-question">
-                    Do you provide cash on delivery?
-                    <i class="bi bi-plus-lg"></i>
-                </button>
-
-                <div class="faq-answer">
-                    <p>
-                        Yes. Cash on Delivery (COD) is available for selected
-                        locations.
-                    </p>
-                </div>
-            </div>
-
-            <div class="faq-item">
-                <button class="faq-question">
-                    Can I return or exchange products?
-                    <i class="bi bi-plus-lg"></i>
-                </button>
-
-                <div class="faq-answer">
-                    <p>
-                        Yes. Damaged or incorrect products can be returned or
-                        exchanged according to our return policy.
-                    </p>
-                </div>
-            </div>
-
-            <div class="faq-item">
-                <button class="faq-question">
-                    How can I contact customer support?
-                    <i class="bi bi-plus-lg"></i>
-                </button>
-
-                <div class="faq-answer">
-                    <p>
-                        You can contact us through phone, email, or the Contact
-                        Us page for quick assistance.
-                    </p>
-                </div>
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
 <section class="cta">
 
     <div class="cta-container">
