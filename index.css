@@ -1146,7 +1146,7 @@ body.dark-mode .user h4{
 }
 
 .cta-content h2 span{
-    color:#F59E0B;
+    color:var(--secondary);
 }
 
 .cta-content p{
