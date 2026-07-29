@@ -636,7 +636,7 @@ body.dark-mode .section-title span{
     text-align:center;
     font-size:42px;
     font-weight:800;
-    color:#1f2937;
+    color:var(--primary);
     margin:0 0 50px;
     line-height:1.2;
     position:relative;
@@ -646,7 +646,7 @@ body.dark-mode .section-title span{
     content:"";
     width:80px;
     height:4px;
-    background:var(--primary);
+    background:var(--secondary);
     display:block;
     margin:18px auto 0;
     border-radius:10px;

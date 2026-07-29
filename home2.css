@@ -454,37 +454,29 @@ body.dark-mode .overlay a:hover{
 .collections .section-title span{
     display:inline-block;
     padding:10px 28px;
-    background:var(--primary);
-    color:#fff;
-    font-size:14px;
+    color:var(--secondary);
+    font-size:20px;
     font-weight:700;
-    letter-spacing:3px;
+    letter-spacing:0.5px;
     text-transform:uppercase;
     border-radius:50px;
-    box-shadow:0 10px 25px rgba(37,99,235,.25);
-    transition:.4s;
-}
-
-.collections .section-title span:hover{
-    background:var(--secondary);
-    color:white ;
-    transform:translateY(-4px);
-    box-shadow:0 15px 30px rgba(245,158,11,.35);
 }
 
 .collections .section-title h2{
     margin-top:22px;
     font-size:46px;
     font-weight:700;
-    color:var(--secondary);
+    color:var(--primary);
     position:relative;
 }
-
+.collections .section-title h2 span{
+    color: var(--secondary);
+    font-size: 36px !important;
+}
 .collections .section-title h2::after{
     content:"";
     width:90px;
     height:4px;
-    background:linear-gradient(90deg,#2563EB,#F59E0B);
     display:block;
     margin:18px auto 0;
     border-radius:10px;
@@ -604,7 +596,7 @@ body.dark-mode .collections .section-title p{
 }
 
 .rating{
-    color:#F59E0B;
+    color:var(--secondary);
     margin-bottom:15px;
 }
 
@@ -618,7 +610,7 @@ body.dark-mode .collections .section-title p{
 .new-price{
     font-size:22px;
     font-weight:700;
-    color:#2563EB;
+    color:var(--primary);
 }
 
 .price del{
@@ -682,21 +674,12 @@ body.dark-mode .arrival-content p{
 .new-arrivals .section-title span{
     display:inline-block;
     padding:10px 28px;
-    background:var(--primary);
-    color:#fff;
-    font-size:14px;
+    color:var(--primary);
+    font-size:24px;
     font-weight:700;
-    letter-spacing:3px;
+    letter-spacing:0.5px;
     text-transform:uppercase;
     border-radius:50px;
-    box-shadow:0 10px 25px rgba(37,99,235,.25);
-    transition:.4s ease;
-}
-
-.new-arrivals .section-title span:hover{
-    background:var(--secondary);
-    transform:translateY(-4px);
-    box-shadow:0 15px 30px rgba(245,158,11,.35);
 }
 
 .new-arrivals .section-title h2{
@@ -861,21 +844,18 @@ body.dark-mode .new-arrivals .section-title p{
 .author-content span{
     display:inline-block;
     padding:10px 26px;
-    background:var(--primary);
-    color:#fff;
+    color:var(--secondary);
     border-radius:40px;
-    font-size:13px;
+    font-size:23px;
+    font-weight: bold;
     letter-spacing:2px;
     text-transform:uppercase;
     margin-bottom:20px;
 }
-.author-content span:hover{
-    background: var(--secondary);
-    color: var(--white);
-}
+
 .author-content h2{
     font-size:48px;
-    color:var(--black);
+    color:var(--primary);
     margin-bottom:10px;
 }
 
