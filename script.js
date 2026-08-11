@@ -1,53 +1,128 @@
-// =========================
-// Mobile Menu
-// =========================
+
 const menuBtn = document.getElementById("menuBtn");
-const navMenu = document.getElementById("navMenu");
+const navMenu = document.querySelector(".nav-menu");
 
 if (menuBtn && navMenu) {
+
     menuBtn.addEventListener("click", () => {
+
         navMenu.classList.toggle("active");
+
+        const icon = menuBtn.querySelector("i");
+
+        if (navMenu.classList.contains("active")) {
+
+            icon.classList.remove("fa-bars");
+            icon.classList.add("fa-xmark");
+
+        } else {
+
+            icon.classList.remove("fa-xmark");
+            icon.classList.add("fa-bars");
+        }
     });
 }
 
-// =========================
-// Dark Mode
-// =========================
-const themeBtn = document.getElementById("themeBtn");
-const themeIcon = document.getElementById("themeIcon");
+document.addEventListener("DOMContentLoaded", () => {
 
-if (themeBtn && themeIcon) {
+    const currentPage =
+        window.location.pathname.split("/").pop() || "index.html";
 
-    if (localStorage.getItem("theme") === "dark") {
-        document.body.classList.add("dark-mode");
-        themeIcon.classList.replace("bi-moon-fill", "bi-sun-fill");
+    const navLinks = document.querySelectorAll(".nav-menu a");
+
+    navLinks.forEach(link => {
+
+        const href = link.getAttribute("href");
+
+        if (!href) return;
+
+        const linkPage = href.split("/").pop();
+
+        link.classList.remove("active");
+
+        if (linkPage === currentPage) {
+            link.classList.add("active");
+        }
+
+    });
+    const homeBtn = document.querySelector(".dropbtn");
+
+    if (
+        homeBtn &&
+        (currentPage === "index.html" ||
+         currentPage === "home2.html")
+    ) {
+        homeBtn.classList.add("active");
     }
 
+});
+
+const themeBtn = document.getElementById("themeBtn");
+
+if (themeBtn) {
+
+    const themeIcon = themeBtn.querySelector("i");
+
+    // Load saved theme
+    if (localStorage.getItem("theme") === "dark") {
+
+        document.body.classList.add("dark-mode");
+
+        if (themeIcon) {
+            themeIcon.classList.remove("fa-moon");
+            themeIcon.classList.add("fa-sun");
+        }
+
+    } else {
+
+        document.body.classList.remove("dark-mode");
+
+        if (themeIcon) {
+            themeIcon.classList.remove("fa-sun");
+            themeIcon.classList.add("fa-moon");
+        }
+    }
     themeBtn.addEventListener("click", () => {
 
         document.body.classList.toggle("dark-mode");
 
         if (document.body.classList.contains("dark-mode")) {
-            themeIcon.classList.replace("bi-moon-fill", "bi-sun-fill");
+
+            if (themeIcon) {
+                themeIcon.classList.remove("fa-moon");
+                themeIcon.classList.add("fa-sun");
+            }
+
             localStorage.setItem("theme", "dark");
+
         } else {
-            themeIcon.classList.replace("bi-sun-fill", "bi-moon-fill");
+
+            if (themeIcon) {
+                themeIcon.classList.remove("fa-sun");
+                themeIcon.classList.add("fa-moon");
+            }
+
             localStorage.setItem("theme", "light");
         }
-
     });
 }
 
-// =========================
-// RTL
-// =========================
+
 const rtlBtn = document.getElementById("rtlBtn");
 
 if (rtlBtn) {
 
     if (localStorage.getItem("direction") === "rtl") {
+
         document.documentElement.dir = "rtl";
+
         rtlBtn.innerText = "LTR";
+
+    } else {
+
+        document.documentElement.dir = "ltr";
+
+        rtlBtn.innerText = "RTL";
     }
 
     rtlBtn.addEventListener("click", () => {
@@ -55,24 +130,62 @@ if (rtlBtn) {
         if (document.documentElement.dir === "rtl") {
 
             document.documentElement.dir = "ltr";
+
             rtlBtn.innerText = "RTL";
+
             localStorage.setItem("direction", "ltr");
 
         } else {
 
             document.documentElement.dir = "rtl";
+
             rtlBtn.innerText = "LTR";
+
             localStorage.setItem("direction", "rtl");
-
         }
-
     });
-
 }
 
-// =========================
-// FAQ
-// =========================
+const dropdown = document.querySelector(".dropdown");
+const dropBtn = document.querySelector(".dropbtn");
+
+if (dropdown && dropBtn) {
+
+    dropBtn.addEventListener("click", (e) => {
+
+        // Mobile only
+        if (window.innerWidth <= 768) {
+
+            e.preventDefault();
+
+            dropdown.classList.toggle("active");
+        }
+    });
+}
+
+const navLinks = document.querySelectorAll(".nav-menu > a");
+
+navLinks.forEach(link => {
+
+    link.addEventListener("click", () => {
+
+        if (window.innerWidth <= 768 && navMenu) {
+
+            navMenu.classList.remove("active");
+
+            if (menuBtn) {
+
+                const icon = menuBtn.querySelector("i");
+
+                if (icon) {
+                    icon.classList.remove("fa-xmark");
+                    icon.classList.add("fa-bars");
+                }
+            }
+        }
+    });
+});
+
 const faqItems = document.querySelectorAll(".faq-item");
 
 faqItems.forEach(item => {
@@ -98,10 +211,6 @@ faqItems.forEach(item => {
     }
 
 });
-
-// =========================
-// Testimonial Slider
-// =========================
 const container = document.querySelector(".testimonial-container");
 const cards = document.querySelectorAll(".testimonial-card");
 const next = document.querySelector(".next");
@@ -133,10 +242,6 @@ if (container && next && prev && cards.length > 0) {
     });
 
 }
-
-// =========================
-// Auto Scroll Testimonials
-// =========================
 const wrapper = document.querySelector(".testimonial-wrapper");
 
 if (wrapper) {
@@ -160,9 +265,6 @@ if (wrapper) {
 
 }
 
-// =========================
-// Counter
-// =========================
 const counters = document.querySelectorAll(".counter");
 
 if (counters.length > 0) {
@@ -207,10 +309,6 @@ if (counters.length > 0) {
     counters.forEach(counter => observer.observe(counter));
 
 }
-
-// =========================
-// Choose Cards
-// =========================
 const chooseCards = document.querySelectorAll(".choose-card");
 
 if (chooseCards.length > 0) {
@@ -232,10 +330,6 @@ if (chooseCards.length > 0) {
     chooseCards.forEach(card => chooseObserver.observe(card));
 
 }
-
-// =========================
-// Value Cards
-// =========================
 const valueCards = document.querySelectorAll(".value-card");
 
 if (valueCards.length > 0) {
@@ -268,10 +362,6 @@ if (valueCards.length > 0) {
     });
 
 }
-
-// =========================
-// CTA Animation
-// =========================
 const cta = document.querySelector(".cta");
 
 if (cta) {
@@ -293,10 +383,6 @@ if (cta) {
     ctaObserver.observe(cta);
 
 }
-
-// =========================
-// Pricing Hero Parallax
-// =========================
 const hero = document.querySelector(".pricing-hero");
 
 if (hero) {
@@ -309,9 +395,6 @@ if (hero) {
     });
 
 }
-// =========================
-// Book FAQ
-// =========================
 
 const bookFaqItems = document.querySelectorAll(".book-faq-item");
 

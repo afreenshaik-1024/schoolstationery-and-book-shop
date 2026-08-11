@@ -3,65 +3,77 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>school stationery and book shop</title>
+      <title>School stationery and book shop</title>
     <link rel="stylesheet" href="contact.css">
-    <link rel="stylesheet" href="navandfooter.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
-    <link rel="stylesheet"href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css" rel="stylesheet">
+    <link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
 <body>
 <nav class="navbar">
-    <div class="nav-container">
+    <div class="logo">
+        <a href="index.html">
+            <img src="images/imagelogo.png" alt="EduBooks Logo">
+            <span>EduBooks</span>
+        </a>
+    </div>
+    <div class="nav-menu">
+        <div class="dropdown">
 
-        <!-- Logo -->
-        <div class="logo">
-            <a href="/">
-                <img src="images/imagelogo.png" alt="EduBooks Logo">
-                <span>EduBooks</span>
+            <a href="index.html" class="dropbtn">
+                Home
+                <i class="fa-solid fa-chevron-down"></i>
             </a>
-        </div>
 
-        <!-- Mobile Menu Button -->
-        <div class="menu-btn" id="menuBtn">
-            ☰
-        </div>
-
-        <!-- Navigation -->
-        <div class="nav-menu" id="navMenu">
-
-            <div class="dropdown">
-                <a href="index.html" class="dropbtn">Home ▾</a>
-                <div class="dropdown-content">
-                    <a href="index.html">Home 1</a>
-                    <a href="home2.html">Home 2</a>
-                </div>
-            </div>
-
-            <a href="about.html">About</a>
-            <a href="services.html">Services</a>
-            <a href="pricing.html">Pricing</a>
-            <a href="blog.html">Blog</a>
-            <a href="contact.html">Contact</a>
-
-            <!-- Right Buttons -->
-            <div class="actions">
-                <button class="btn toggle-btn" id="themeBtn">
-                    <i class="bi bi-moon-fill" id="themeIcon"></i>
-                </button>
-
-                <button class="btn toggle-btn" id="rtlBtn">
-                    RTL
-                </button>
-
-                <a href="login.html" class="btn login-btn">
-                    Login
-                </a>
+            <div class="dropdown-content">
+                <a href="index.html">Home 1</a>
+                <a href="home2.html">Home 2</a>
             </div>
 
         </div>
+
+        <a href="about.html">About</a>
+
+        <a href="services.html">Services</a>
+
+        <a href="pricing.html">Pricing</a>
+
+        <a href="blog.html">Blog</a>
+
+        <a href="contact.html">Contact</a>
+
+        <div class="mobile-login">
+
+            <a href="login.html" class="login-btn">
+                Login
+            </a>
+
+        </div>
+
 
     </div>
+
+    <div class="actions">
+        <a href="login.html" class="login-btn desktop-login">
+            Login
+        </a>
+        <button class="btn toggle-btn" id="themeBtn">
+
+            <i class="fa-solid fa-moon"></i>
+        </button>
+        <button class="btn toggle-btn" id="rtlBtn">
+            RTL
+
+        </button>
+        <button class="menu-btn" id="menuBtn">
+
+            <i class="fa-solid fa-bars"></i>
+
+        </button>
+
+    </div>
+
+
 </nav>
 <section class="contact-hero">
 
@@ -71,7 +83,7 @@
 
         <h2>Get In Touch</h2>
 
-        <h1>We're Here to <span>Help You</span></h1>
+        <h1>We're Here to Help You</h1>
 
         <p>
             Have questions about our study materials, services, or pricing?

@@ -15,8 +15,6 @@ body{
     padding:15px;
 }
 
-/* Form Card */
-
 .form{
     width:100%;
     max-width:390px;
@@ -25,8 +23,6 @@ body{
     padding:18px;
     box-shadow:0 12px 30px rgba(0,0,0,.15);
 }
-
-/* Header */
 
 .top-header{
     display:flex;
@@ -100,8 +96,6 @@ body{
     color:#fff;
 }
 
-/* Inputs */
-
 .input-box{
     display:flex;
     align-items:center;
@@ -135,8 +129,6 @@ body{
     cursor:pointer;
 }
 
-/* Checkbox */
-
 .remember{
     display:flex;
     align-items:center;
@@ -150,8 +142,6 @@ body{
     width:14px;
     height:14px;
 }
-
-/* Signup */
 
 .signup-btn{
     width:100%;
@@ -169,8 +159,6 @@ body{
 .signup-btn:hover{
     transform:translateY(-2px);
 }
-
-/* Divider */
 
 .divider{
     display:flex;
@@ -191,8 +179,6 @@ body{
     font-size:11px;
     color:#888;
 }
-
-/* Social */
 
 .google,
 .apple{
@@ -240,9 +226,6 @@ body{
 .login a:hover{
     text-decoration:underline;
 }
-/* =========================
-   DARK MODE
-========================= */
 
 body.dark-mode{
     background:linear-gradient(135deg,#111827,#1f2937);
@@ -308,9 +291,6 @@ body.dark-mode .mode-btn{
     background:#2962ff;
     color:#fff;
 }
-/* ==========================
-   1024px (Small Laptop)
-========================== */
 @media (max-width:1024px){
 
     .form{
@@ -351,11 +331,6 @@ body.dark-mode .mode-btn{
         height:42px;
     }
 }
-
-
-/* ==========================
-   768px (Tablet)
-========================== */
 @media (max-width:768px){
 
     body{

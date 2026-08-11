@@ -1,4 +1,4 @@
-// Theme Toggle
+
 const themeBtn = document.getElementById("theme-btn");
 
 themeBtn.addEventListener("click", () => {
@@ -14,8 +14,6 @@ themeBtn.addEventListener("click", () => {
         icon.classList.add("fa-moon");
     }
 });
-
-// RTL Toggle
 const rtlBtn = document.getElementById("rtl-btn");
 
 rtlBtn.addEventListener("click", () => {
@@ -27,8 +25,6 @@ rtlBtn.addEventListener("click", () => {
         rtlBtn.innerText = "LTR";
     }
 });
-
-// Show / Hide Password
 const password = document.getElementById("password");
 const togglePassword = document.querySelector(".toggle-password i");
 
